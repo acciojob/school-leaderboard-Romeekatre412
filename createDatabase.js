@@ -1,11 +1,15 @@
 const { db } = require("./app");
 const Leaderboard = require("./model");
-const { data } = require("./data");
+const data = require("./data"); // ✅ correct import
 
 const refreshAll = async () => {
-  await Leaderboard.deleteMany({});
-  // console.log(connection)
-  await Leaderboard.insertMany(data);
-  console.log("done!");
+  try {
+    await Leaderboard.deleteMany({}); // clear old wrong data
+    await Leaderboard.insertMany(data); // insert correct data
+    console.log("done!");
+  } catch (err) {
+    console.log(err);
+  }
 };
+
 refreshAll();

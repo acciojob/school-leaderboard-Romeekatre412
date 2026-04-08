@@ -161,4 +161,4 @@ const data = [
     { "name": "Ivan Stosic", "username": "ivan100sic", "global_rank": 160, "country_rank": 1, "rating": 2497, "diff": 0, "country_code": "RS", "country": "Serbia", "institution": "Faculty of Sciences and Mathematics, University of Nis", "institution_type": "College", "all_rating": "2497", "user_gender": "Male" },
 ]
 
-exports.data = data;
+module.exports = data;

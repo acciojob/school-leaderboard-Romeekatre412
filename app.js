@@ -4,9 +4,7 @@ const app = express();
 const config = require("./config.json");
 
 //== connect to database
-const mongoURI =
-  config.MONGODB_URI || "mongodb://localhost:27017" + "/newsFeed";
-
+const mongoURI = "mongodb://127.0.0.1:27017/leaderboardDB";
 let mongoose = require("mongoose");
 const Leaderboard = require("./model");
 
